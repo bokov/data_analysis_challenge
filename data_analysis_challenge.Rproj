@@ -1,0 +1,14 @@
+Version: 1.0
+ProjectId: 8428a5e1-0f1b-432c-ae0e-2ffd8f7fae59
+
+RestoreWorkspace: Default
+SaveWorkspace: Default
+AlwaysSaveHistory: Default
+
+EnableCodeIndexing: Yes
+UseSpacesForTab: Yes
+NumSpacesForTab: 2
+Encoding: UTF-8
+
+RnwWeave: Sweave
+LaTeX: XeLaTeX
